@@ -1,8 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=190&section=header&text=Juan%20Sebastian%20Meza&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Cloud%20%26%20Data%20Enthusiast&descSize=15&descAlignY=63" width="100%" alt="Juan Sebastian Meza — Full Stack Developer, Cloud & Data Enthusiast" />
+  <img src="./banner.svg" width="100%" alt="Juan Sebastian Meza — Full Stack Developer, Cloud &amp; Data Enthusiast" />
 
   <h3>Building web applications. Exploring cloud and data.</h3>
-  <p>Systems Engineering Student · Colombia</p>
 
   <a href="https://www.linkedin.com/in/juan-meza-082333407/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jsmeza.ing@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -81,5 +80,4 @@ A full-stack web application designed to streamline appointment scheduling and c
 <div align="center">
   <strong>Always learning. Always building.</strong>
   <p>Let's connect and build something meaningful.</p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=100&section=footer" width="100%" alt="" />
 </div>
